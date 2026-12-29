@@ -41,7 +41,7 @@
                img-src 'self' data: blob: https://haramain.prh.gov.sa;
                frame-src 'self' https://www.youtube-nocookie.com;
                media-src 'self' blob: https://mushaf-audio.mushaftarteel.workers.dev https://storage.cms.itqan.dev https://mirrors.quranicaudio.com https://archive.org https://*.archive.org https://download.quranicaudio.com https://server8.mp3quran.net https://cdn.mp3quran.net https://d1.islamhouse.com https://haramain.prh.gov.sa;
-               connect-src 'self' blob: https://api.mp3quran.net https://api.qurancdn.com https://verses.quran.foundation https://quranenc.com https://www.mp3quran.net https://mushaf-audio.mushaftarteel.workers.dev https://storage.cms.itqan.dev https://mirrors.quranicaudio.com https://archive.org https://*.archive.org https://download.quranicaudio.com https://server8.mp3quran.net https://cdn.mp3quran.net https://d1.islamhouse.com https://notyousha.github.io;
+               connect-src 'self' blob: https://mauiza-khutbah.mushaftarteel.workers.dev https://api.mp3quran.net https://api.qurancdn.com https://verses.quran.foundation https://quranenc.com https://www.mp3quran.net https://mushaf-audio.mushaftarteel.workers.dev https://storage.cms.itqan.dev https://mirrors.quranicaudio.com https://archive.org https://*.archive.org https://download.quranicaudio.com https://server8.mp3quran.net https://cdn.mp3quran.net https://d1.islamhouse.com https://notyousha.github.io;
                worker-src 'self';
                manifest-src 'self';
                object-src 'none';
@@ -188,14 +188,14 @@
     <!--
       The 2.0 opening's ground, painted from the first frame. Without it the window showed empty while the
       rebuild's code loaded and then the opening veil (src/v2/opening.ts) popped in on top: a flicker on
-      every launch. The veil's own ground, paper by day and black at night; main.tsx removes it for the old app, and the veil
+      every launch. The veil's own ground, light grey by day and black at night; main.tsx removes it for the old app, and the veil
       removes it once it is up.
     -->
     <style>
-      #boot { position: fixed; inset: 0; z-index: 999; background: #050506; }
-      html[data-v2-theme='light'] #boot { background: #f7f1e4; }
+      #boot { position: fixed; inset: 0; z-index: 999; background: #000; }
+      html[data-v2-theme='light'] #boot { background: #f2f2f3; }
     </style>
-    <script type="module" crossorigin src="/mushaf-preview/assets/index-BEawDdow.js"></script>
+    <script type="module" crossorigin src="/mushaf-preview/assets/index-B4Kozr_5.js"></script>
   <link rel="manifest" href="/mushaf-preview/manifest.webmanifest"></head>
   <body>
     <div id="boot" aria-hidden="true"></div>
