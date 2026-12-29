@@ -27,8 +27,10 @@ jobs:
       - continue-on-error: true
         working-directory: site
         run: |
-          curl -sSfL --retry 3 -o "$RUNNER_TEMP/prayers.mjs" https://raw.githubusercontent.com/NotYousha/mushaf/rebuild/scripts/prayers.mjs
-          node "$RUNNER_TEMP/prayers.mjs" prayers
+          for f in scripts/prayers.mjs worker/src/prayers.mjs; do
+            curl -sSfL --retry 3 --create-dirs -o "$RUNNER_TEMP/$f" "https://raw.githubusercontent.com/NotYousha/mushaf/rebuild/$f"
+          done
+          node "$RUNNER_TEMP/scripts/prayers.mjs" prayers
           git config user.name "preview-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add prayers
